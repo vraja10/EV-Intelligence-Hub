@@ -1,0 +1,64 @@
+{
+  "model_name": "Extra Trees",
+  "features": [
+    "top_speed_kmh",
+    "battery_capacity_kWh",
+    "number_of_cells",
+    "torque_nm",
+    "efficiency_wh_per_km",
+    "acceleration_0_100_s",
+    "fast_charging_power_kw_dc",
+    "towing_capacity_kg",
+    "cargo_volume_l",
+    "seats",
+    "length_mm",
+    "width_mm",
+    "height_mm",
+    "battery_type",
+    "fast_charge_port",
+    "drivetrain",
+    "segment",
+    "car_body_type"
+  ],
+  "numeric_features": [
+    "top_speed_kmh",
+    "battery_capacity_kWh",
+    "number_of_cells",
+    "torque_nm",
+    "efficiency_wh_per_km",
+    "acceleration_0_100_s",
+    "fast_charging_power_kw_dc",
+    "towing_capacity_kg",
+    "cargo_volume_l",
+    "seats",
+    "length_mm",
+    "width_mm",
+    "height_mm"
+  ],
+  "categorical_features": [
+    "battery_type",
+    "fast_charge_port",
+    "drivetrain",
+    "segment",
+    "car_body_type"
+  ],
+  "target": "range_km",
+  "dataset_source": "synthetic demo dataset (replace with Kaggle CSV for project results)",
+  "rows_used": 180,
+  "train_rows": 144,
+  "test_rows": 36,
+  "metrics": [
+    {
+      "model": "Random Forest",
+      "MAE_km": 24.4,
+      "RMSE_km": 31.82,
+      "R2": 0.946
+    },
+    {
+      "model": "Extra Trees",
+      "MAE_km": 17.83,
+      "RMSE_km": 23.68,
+      "R2": 0.97
+    }
+  ]
+}
